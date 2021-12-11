@@ -1,3 +1,5 @@
+_For minishell project, we will be using a global structure containing our environment `g_session`, but what really is an environment?_
+
 ## What is the environment if not the shell?
 To understand Unix behavior we can look at the syscalls (the basic API dor interacting with the kernel and OS) such as the `exec` family of calls.
 The initial argument for these functions is the name of a file that is to be executed. 
