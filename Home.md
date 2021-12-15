@@ -1,1 +1,2 @@
 ![42Projects - Minishell](https://user-images.githubusercontent.com/62228465/142232972-b19a1931-d99c-4bdc-ae36-c622106882a0.jpeg)
+![](https://www.notion.so/Minishell-Materials-7bbd45a806e04395ab578ca3f805806c#31d421d190584d25b8843450d760ea83)
