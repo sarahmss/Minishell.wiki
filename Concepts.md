@@ -1,3 +1,5 @@
+![42Projects - Minishell](https://user-images.githubusercontent.com/62228465/142232972-b19a1931-d99c-4bdc-ae36-c622106882a0.jpeg)
+
 ## Prompt, commandline, shell and terminal. 
 
 |                     |  Definition         |
