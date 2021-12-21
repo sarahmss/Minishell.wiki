@@ -1,3 +1,4 @@
+# How a shell works?
 
 As soon as you launch the terminal, you are prompted with commands. If you're on Linux this prompt may take the form of some text followed by a dollar sign which waits for commands to be executed.
 
@@ -11,4 +12,4 @@ Before all this happens, the shell needs some information.
 7. If it is an alias, substitute for the command it is aliased to.
 8. Compare this command to the names of commands that are built into the shell. 
 9. Check if our command is a relative path (in this case, the command will begin with a period `.`)
-10. Search its environment for the PATH variable. This environment variable contains paths of the directories that the shell must search, looking for files that match the command.
+10. Search in its environment for the PATH variable. This environment variable contains paths of the directories that the shell must search, looking for files that match the command.
