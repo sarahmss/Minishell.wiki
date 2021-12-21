@@ -1,4 +1,3 @@
-![42Projects - Minishell](https://user-images.githubusercontent.com/62228465/142232972-b19a1931-d99c-4bdc-ae36-c622106882a0.jpeg)
 
 As soon as you launch the terminal, you are prompted with commands. If you're on Linux this prompt may take the form of some text followed by a dollar sign which waits for commands to be executed.
 
