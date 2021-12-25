@@ -13,6 +13,16 @@ The initial argument for these functions is the name of a file that is to be exe
 * Every shell has a set of attached variables
 * the Variable SHELL contains the path to the current shell.
 While Environment variables are 'global' and shared by all shells started **AFTER** variable is defined, Shell's variables are **ONLY** present in the shell in which they were defined. Since that, _environment variables_ are inherited by child shells but _shell variables_ are not.
+* Shell variable can be made an environment variable using _**export**_ command
+
+
+|[Envirnments vs. shell variables](https://www.purdue.edu/hla/sites/varalalab/wp-content/uploads/sites/20/2018/02/Lecture_5.pdf) |                        |
+| ------------------- | -------------------                |
+|$ export FOO=BAR     | FOO defined in the environment     |
+|$ FOO2=BAR2          | FOO2 defined in shell              |
+|$ bash               | Starts new shell                   |
+|$ echo $FOO          | BAR                                |
+|$ echo $FOO2         | empty                              |
 
 ### Shell Parameter Expansion
 The `'$'` character introduces parameter expansion, command substitution, or arithmetic expansion. 
